@@ -10,7 +10,7 @@ export default function ThemeToggle() {
   return (
     <button
       type="button"
-      className="rounded-full border border-white/20 p-2 transition hover:border-brand-electric"
+      className="glass rounded-full p-2 transition hover:border-white/25"
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label="Basculer le theme"
     >

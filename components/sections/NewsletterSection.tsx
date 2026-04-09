@@ -46,12 +46,12 @@ export default function NewsletterSection() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="flex-1 rounded-full border border-white/15 bg-transparent px-5 py-3 outline-none transition focus:border-brand-electric"
+              className="flex-1 rounded-full border border-white/15 bg-transparent px-5 py-3 outline-none transition focus:border-white/30"
               placeholder="Votre email"
             />
             <button
               type="submit"
-              className="rounded-full bg-brand-electric px-6 py-3 font-semibold text-white disabled:opacity-60"
+              className="btn-holo rounded-full px-6 py-3 font-semibold text-white disabled:opacity-60"
               disabled={state === "loading"}
             >
               {state === "loading" ? "Envoi..." : "S’abonner"}

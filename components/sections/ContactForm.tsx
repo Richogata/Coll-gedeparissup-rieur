@@ -77,14 +77,14 @@ export default function ContactForm() {
         <textarea
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
-          className="h-32 w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-brand-electric"
+          className="h-32 w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-white/30"
         />
         {errors.message?.[0] && <p className="mt-1 text-xs text-red-400">{errors.message[0]}</p>}
       </div>
       <button
         type="submit"
         disabled={status === "loading" || !validation.success}
-        className="mt-5 rounded-full bg-brand-electric px-6 py-3 font-semibold text-white disabled:opacity-50"
+        className="btn-holo mt-5 rounded-full px-6 py-3 font-semibold text-white disabled:opacity-50"
       >
         {status === "loading" ? "Envoi..." : "Envoyer"}
       </button>
@@ -114,7 +114,7 @@ function Field({
         type={type}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-brand-electric"
+        className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-white/30"
       />
       {error && <p className="mt-1 text-xs text-red-400">{error}</p>}
     </div>

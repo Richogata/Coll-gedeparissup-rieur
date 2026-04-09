@@ -1,18 +1,22 @@
 import Link from "next/link";
+import { campusInfo } from "@/lib/data";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-brand-night/90">
+    <footer className="border-t border-white/10 bg-brand-night/70 backdrop-blur-xl">
       <div className="section-container grid gap-8 py-14 md:grid-cols-4">
         <div>
-          <h3 className="text-lg font-semibold">Collège de Paris Supérieur Togo</h3>
-          <p className="mt-3 text-sm text-brand-soft">Université technologique internationale à Lomé.</p>
+          <h3 className="text-lg font-semibold">
+            <span className="text-holo">Collège de Paris Supérieur</span>{" "}
+            <span className="text-white/90">— Togo</span>
+          </h3>
+          <p className="mt-3 text-sm text-brand-soft">École française au Togo • Université technologique internationale à Lomé.</p>
         </div>
         <div>
           <h4 className="font-semibold">Contact</h4>
-          <p className="mt-3 text-sm text-brand-soft">+228 93 23 64 28</p>
-          <p className="text-sm text-brand-soft">563G+HM3, Lomé</p>
-          <p className="text-sm text-brand-soft">Ouverture 08:30</p>
+          <p className="mt-3 text-sm text-brand-soft">{campusInfo.phoneDisplay}</p>
+          <p className="text-sm text-brand-soft">{campusInfo.address}</p>
+          <p className="text-sm text-brand-soft">{campusInfo.hoursStatus}</p>
         </div>
         <div>
           <h4 className="font-semibold">Programmes</h4>

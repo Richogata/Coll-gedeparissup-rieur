@@ -22,7 +22,7 @@ export default function ProgramCard({ program }: { program: Program }) {
       transition={{ type: "spring", stiffness: 220, damping: 16 }}
       style={{ transformStyle: "preserve-3d" }}
     >
-      <p className="text-xs uppercase tracking-[0.2em] text-brand-electric">{program.level}</p>
+      <p className="text-xs uppercase tracking-[0.2em] text-holo">{program.level}</p>
       <h3 className="mt-3 text-xl font-semibold">{program.title}</h3>
       <p className="mt-3 text-sm text-brand-soft">{program.description}</p>
       <div className="mt-4 flex items-center justify-between text-xs text-brand-soft">
@@ -31,12 +31,12 @@ export default function ProgramCard({ program }: { program: Program }) {
       </div>
       <ul className="mt-4 space-y-1 text-sm text-slate-200">
         {program.outcomes.map((outcome) => (
-          <li key={outcome}>• {outcome}</li>
+          <li key={outcome}>- {outcome}</li>
         ))}
       </ul>
       <Link
         href={`/admission?program=${encodeURIComponent(program.title)}`}
-        className="mt-5 inline-block rounded-full bg-brand-electric px-4 py-2 text-sm font-medium text-white transition group-hover:translate-x-1"
+        className="btn-holo mt-5 inline-block rounded-full px-4 py-2 text-sm font-medium text-white transition group-hover:translate-x-1"
       >
         Voir inscription
       </Link>

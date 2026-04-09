@@ -38,7 +38,9 @@ export default function TestimonialSlider() {
                     <p className="text-sm text-brand-soft">{testimonial.role}</p>
                   </div>
                 </div>
-                <p className="mt-4 text-sm text-slate-100">“{testimonial.quote}”</p>
+                {testimonial.quote?.trim() ? (
+                  <p className="mt-4 text-sm text-slate-100">“{testimonial.quote}”</p>
+                ) : null}
               </article>
             </SwiperSlide>
           ))}

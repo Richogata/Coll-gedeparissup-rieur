@@ -27,9 +27,9 @@ export default function AnimatedCounter({ value, suffix, label }: { value: numbe
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className="glass rounded-2xl p-6"
+      className="glass rounded-2xl p-6 shadow-holo"
     >
-      <div ref={ref} className="text-4xl font-semibold text-brand-electric">0{suffix}</div>
+      <div ref={ref} className="text-holo text-4xl font-semibold">0{suffix}</div>
       <p className="mt-2 text-sm text-brand-soft">{label}</p>
     </motion.div>
   );

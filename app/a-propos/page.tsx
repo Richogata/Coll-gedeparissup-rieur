@@ -17,7 +17,7 @@ export default function AProposPage() {
     <main className="section-space">
       <div className="section-container">
         <SectionTitle
-          eyebrow="Storytelling"
+          eyebrow="À propos"
           title="Former les leaders digitaux africains"
           subtitle="CDPS Togo développe des talents capables d’innover, d’entreprendre et d’exceller sur des marchés internationaux."
         />

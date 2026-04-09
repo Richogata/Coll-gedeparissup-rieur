@@ -13,7 +13,7 @@ export default function FloatingApplyButton() {
     >
       <Link
         href="/admission"
-        className="rounded-full bg-brand-electric px-5 py-3 text-sm font-semibold text-white shadow-glow transition hover:scale-105"
+        className="btn-holo animate-pulse-glow rounded-full px-5 py-3 text-sm font-semibold text-white transition hover:scale-105"
       >
         Inscription campus
       </Link>

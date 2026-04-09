@@ -115,22 +115,39 @@ export const stats = [
 
 export const testimonials = [
   {
-    name: "Ariane K.",
-    role: "Master Digital Product",
-    quote: "La pédagogie projet et l’accompagnement carrière m’ont permis de décrocher un stage en entreprise internationale.",
-    image: "/images/student-2.jpg"
+    name: "Kossi Mensah",
+    role: "Avis • il y a 2 mois • ❤️ 12 • ⭐⭐⭐⭐⭐",
+    quote:
+      "Franchement, j’étais sceptique au début mais cette université m’a vraiment surpris. Les cours sont bien structurés, les professeurs prennent le temps d’expliquer et surtout il y a un vrai suivi. Aujourd’hui je me sens beaucoup plus confiant pour mon avenir professionnel.",
+    image: "https://randomuser.me/api/portraits/men/32.jpg"
   },
   {
-    name: "Michel E.",
-    role: "Bachelor Informatique",
-    quote: "Les labs tech et masterclass m’ont donné un vrai avantage technique dès la première année.",
-    image: "/images/student-1.jpg"
+    name: "Aïcha Bello",
+    role: "Avis • il y a 3 mois • ❤️ 8 • ⭐⭐⭐⭐⭐",
+    quote:
+      "Une expérience incroyable ! L’environnement est sérieux et motivant. J’ai particulièrement aimé les projets pratiques qui m’ont permis d’appliquer directement ce que j’apprends. Je recommande à 100%.",
+    image: "https://randomuser.me/api/portraits/women/44.jpg"
   },
   {
-    name: "Nadia S.",
-    role: "Bachelor Marketing",
-    quote: "Le programme est très concret, orienté résultats et connecté au marché africain et global.",
-    image: "/images/student-3.jpg"
+    name: "Franck Agbeko",
+    role: "Avis • il y a 1 mois • ❤️ 15 • ⭐⭐⭐⭐⭐",
+    quote:
+      "Le Collège de Paris Supérieur m’a ouvert beaucoup d’opportunités. Grâce à leur approche moderne et orientée vers le marché du travail, j’ai déjà acquis des compétences concrètes en informatique. C’est clairement un bon investissement.",
+    image: "https://randomuser.me/api/portraits/men/75.jpg"
+  },
+  {
+    name: "Nadine Kouassi",
+    role: "Avis • il y a 6 mois • ❤️ 6 • ⭐⭐⭐⭐⭐",
+    quote:
+      "Très bonne école ! L’administration est réactive et les enseignants sont accessibles. On sent qu’ils veulent vraiment la réussite des étudiants. Je ne regrette pas mon choix.",
+    image: "https://randomuser.me/api/portraits/women/68.jpg"
+  },
+  {
+    name: "Samuel Tchalla",
+    role: "Avis • il y a 4 mois",
+    quote:
+      "Ce que j’aime ici, c’est l’ambiance : sérieuse mais pas stressante. On est bien encadré et motivé à donner le meilleur de soi-même. Les infrastructures sont propres et adaptées.",
+    image: "https://randomuser.me/api/portraits/men/54.jpg"
   }
 ];
 
@@ -178,3 +195,31 @@ export const navLinks = [
   { href: "/contact", label: "Contact" },
   { href: "/blog", label: "Blog" }
 ];
+
+export const campusInfo = {
+  name: "College de Paris Supérieur-Togo",
+  address: "563G+HM3, Lomé",
+  phoneDisplay: "+228 93 23 64 28",
+  phoneE164: "+22893236428",
+  hoursStatus: "Ouvert · Ferme à 17:00",
+  google: {
+    reviewsLabel: "7 avis Google",
+    source: "College de Paris Supérieur-Togo",
+    excerpt:
+      "Collège de Paris Supérieur Togo est un établissement d'enseignement supérieur membre du groupe Collège de Paris. Le groupe ayant pour mission de rendre l'excellence accessible à l'international, Collège de Paris Supérieur Togo est l'une des..."
+  },
+  updates: [
+    {
+      date: "2026-04-03",
+      text: "💻 Fiche métier : Développeur web — Le digital évolue vite… et les développeurs web sont au cœur de cette transformation."
+    },
+    {
+      date: "2026-03-27",
+      text: "💻 Le numérique a besoin de profils solides. Pourquoi pas vous ? Aujourd’hui, les…"
+    }
+  ],
+  links: {
+    mapsEmbed: "https://www.google.com/maps?q=563G%2BHM3%2C%20Lom%C3%A9&output=embed",
+    mapsSearch: "https://www.google.com/maps/search/?api=1&query=563G%2BHM3%2C%20Lom%C3%A9"
+  }
+} as const;

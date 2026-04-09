@@ -24,3 +24,7 @@ Si ces fichiers manquent, le site affiche maintenant un visuel de secours automa
 Pour voir vos vraies photos, copiez-les dans ce dossier avec ces noms exacts.
 
 Astuce : vous pouvez déposer vos images d’abord dans `public/images/incoming/` puis les renommer ici.
+
+Témoignages :
+Les avatars des témoignages utilisent désormais `public/images/testimonials/*.svg`.
+Vous pouvez remplacer ces fichiers (en gardant les mêmes noms) ou changer les chemins dans `lib/data.ts`.

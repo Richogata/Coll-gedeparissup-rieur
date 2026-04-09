@@ -94,7 +94,7 @@ export default function AdmissionForm() {
           <select
             value={form.program}
             onChange={(e) => setForm({ ...form, program: e.target.value })}
-            className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-brand-electric"
+            className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-white/30"
           >
             {programs.map((program) => (
               <option key={program.id} value={program.title} className="bg-brand-night">
@@ -108,7 +108,7 @@ export default function AdmissionForm() {
           <select
             value={form.level}
             onChange={(e) => setForm({ ...form, level: e.target.value as FormState["level"] })}
-            className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-brand-electric"
+            className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-white/30"
           >
             <option value="Bachelor (Bac +3)" className="bg-brand-night">Bachelor (Bac +3)</option>
             <option value="Master / MBA (Bac +5)" className="bg-brand-night">Master / MBA (Bac +5)</option>
@@ -120,7 +120,7 @@ export default function AdmissionForm() {
         <textarea
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
-          className="h-32 w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-brand-electric"
+          className="h-32 w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none focus:border-white/30"
           placeholder="Décrivez votre projet académique"
         />
         {errors.message?.[0] && <p className="mt-1 text-xs text-red-400">{errors.message[0]}</p>}
@@ -128,7 +128,7 @@ export default function AdmissionForm() {
       <button
         type="submit"
         disabled={status === "loading" || !validation.success}
-        className="mt-5 rounded-full bg-brand-electric px-6 py-3 font-semibold text-white disabled:cursor-not-allowed disabled:opacity-50"
+        className="btn-holo mt-5 rounded-full px-6 py-3 font-semibold text-white disabled:cursor-not-allowed disabled:opacity-50"
       >
         {status === "loading" ? "Envoi en cours..." : "Envoyer ma demande"}
       </button>
@@ -158,7 +158,7 @@ function Field({
         type={type}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none transition focus:border-brand-electric"
+        className="w-full rounded-xl border border-white/20 bg-transparent px-4 py-3 outline-none transition focus:border-white/30"
       />
       {error && <p className="mt-1 text-xs text-red-400">{error}</p>}
     </div>
